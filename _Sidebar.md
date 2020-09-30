@@ -1,6 +1,6 @@
 [Home](https://github.com/mpfthprblmtq/moose/wiki)  
 [Getting Started](https://github.com/mpfthprblmtq/moose/wiki/Getting-Started)  
-   -[Downloading Moose](https://github.com/mpfthprblmtq/moose/wiki/Downloading-and-Running-Moose)  
+   -[Downloading Moose](https://github.com/mpfthprblmtq/moose/wiki/Getting-Started#downloading-moose)  
    -[How To Use Moose](https://github.com/mpfthprblmtq/moose/wiki/Getting-Started)  
 [How does it work?](https://github.com/mpfthprblmtq/moose/wiki/How-Does-It-Work%3F)  
    -[ID3 Tags](google.com)  
