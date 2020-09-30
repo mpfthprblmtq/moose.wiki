@@ -21,6 +21,6 @@ I solved a lot of these problems I've seen with other applications by creating m
 
 ## How do I get started using Moose?
 
-You can either clone the repository, and build it using your favorite IDE, or you can [download an updated .dmg file from my website here.](https://www.prblmtq.com/projects/moose/download/moose-1.2.0-installer.dmg)  Once it's installed, run the app and start editing some files!
+Check out the [Downloading and Running Moose](https://github.com/mpfthprblmtq/moose/wiki/Downloading-and-Running-Moose) article to get Moose running on your machine.
 
 Need some help getting started?  Check out the [Getting Started](https://github.com/mpfthprblmtq/moose/wiki/Getting-Started) page in this wiki!
