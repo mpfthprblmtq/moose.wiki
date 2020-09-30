@@ -1,1 +1,1 @@
-If you've made it this far, you've already followed some of the steps in the 
+If you've made it this far, you've already followed some of the steps in the [Downloading and Running Moose](https://github.com/mpfthprblmtq/moose/wiki/Downloading-and-Running-Moose) wiki page, and you succeeded in getting Moose to run on your machine.
