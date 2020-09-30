@@ -6,6 +6,8 @@ The moose (North America) or elk (Eurasia), *Alces alces*, is a member of the Ne
 
 But that doesn't really have anything to do with this project does it?  The better question is probably *"What is __this__ project?"*
 
+<br/>
+
 ## What is this project?
 
 Moose is my pet project from college that turned out to be more useful than I anticipated.  It's basically just a mp3 information editor, where you can edit the Title, Artist, Album, Year, Genre, etc. for mp3 files.  There are a few different apps out there that do this same thing, but I've found that:
