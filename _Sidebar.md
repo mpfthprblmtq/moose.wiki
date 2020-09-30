@@ -1,1 +1,1 @@
-asdf
+[How does it work?](github.com/mpfthprblmtq/moose/wiki)
