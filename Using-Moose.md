@@ -11,7 +11,7 @@ __Table of Contents:__
 To get started using Moose, import tracks by either dragging mp3 to the table, or by going to File, then Open (⌘O).  This will open those files and display all the information it can find in the table.  
 *Note:  Moose will only pull in .mp3 files, the status logs how many files of each type loaded and didn't load*
 
-### Multiple Track Editor
+## Multiple Track Editor
 
 ![multiple-track-editor](https://prblmtq.com/projects/moose/images/main-frame-multiple-track-editor.png)
 
