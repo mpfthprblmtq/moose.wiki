@@ -45,4 +45,4 @@ This is a logging window that shows you the actions you have performed on the tr
 (*Note:  Logging isn't at the stage I'd like it to be, a future release will have better event logging in this window*)
 
 10.  __Multiple Track Editor:__  
-A basic editor used to edit multiple track's information.  Check out the [Multiple Track Editor section](https://github.com/mpfthprblmtq/moose/wiki/Using-Moose/_edit#multiple-track-editor) to learn more about this.
+A basic editor used to edit multiple track's information.  Check out the [Multiple Track Editor section](https://github.com/mpfthprblmtq/moose/wiki/Using-Moose#multiple-track-editor) to learn more about this.
