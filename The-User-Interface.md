@@ -1,3 +1,8 @@
+In this section, we'll go through each screen in Moose (there's really only one, with a bunch of modals), and describe what they do and what you can do with them.
+
+__Table of Contents:__
+* [Main Interface](https://github.com/mpfthprblmtq/moose/wiki/The-User-Interface#main-interface)
+
 ### Main Interface
 
 ![main-frame](https://prblmtq.com/projects/moose/images/main-frame.png)
