@@ -5,9 +5,10 @@
    -[How To Use Moose](https://github.com/mpfthprblmtq/moose/wiki/Getting-Started#getting-started-with-moose)  
 
 [Using Moose](https://github.com/mpfthprblmtq/moose/wiki/Using-Moose)  
-   -[The Basics](google.com)  
-   -[Autotagging](google.com)  
-   -[Album Art Finder](google.com)  
+   -[The Basics](https://github.com/mpfthprblmtq/moose/wiki/Using-Moose#the-basics)
+   -[Multiple Track Editor](https://github.com/mpfthprblmtq/moose/wiki/Using-Moose#multiple-track-editor)  
+   -[Autotagging](https://github.com/mpfthprblmtq/moose/wiki/Using-Moose#autotagging)  
+   -[Album Art Finder](https://github.com/mpfthprblmtq/moose/wiki/Using-Moose#album-art-finder)  
 
 [How does it work?](https://github.com/mpfthprblmtq/moose/wiki/How-Does-It-Work%3F)  
    -[Technologies Used](google.com)  
