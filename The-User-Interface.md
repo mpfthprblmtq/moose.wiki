@@ -11,4 +11,4 @@ __Table of Contents:__
 
 ## Main Interface
 
-![main-frame](https://prblmtq.com/projects/moose/images/main-frame.png)
+[![main-frame](https://prblmtq.com/projects/moose/images/main-frame.png)](https://prblmtq.com/projects/moose/images/main-frame.png)
