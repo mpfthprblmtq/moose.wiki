@@ -40,6 +40,4 @@ After you've done all that, you should be good to Run the project!
 
 # Getting Started with Moose
 
-If you've made it this far, you've already followed some of the steps in the [Downloading and Running Moose](https://github.com/mpfthprblmtq/moose/wiki/Getting-Started#downloading-moose) wiki section, and you succeeded in getting Moose to run on your machine.
-
-To get started using it, follow along with the articles over in [Using Moose](https://github.com/mpfthprblmtq/moose/wiki/Using-Moose).
+To get started using Moose, follow along with the articles over in [Using Moose](https://github.com/mpfthprblmtq/moose/wiki/Using-Moose)!
