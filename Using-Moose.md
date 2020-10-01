@@ -1,3 +1,11 @@
+__Table of Contents:__
+* [The Basics](https://github.com/mpfthprblmtq/moose/wiki/Using-Moose#the-basics)
+* [Multiple Track Editor](https://github.com/mpfthprblmtq/moose/wiki/Using-Moose#multiple-track-editor)
+
+<br/>
+
+<br/>
+
 ## The Basics
 
 To get started using Moose, import tracks by either dragging mp3 to the table, or by going to File, then Open (⌘O).  This will open those files and display all the information it can find in the table.  
