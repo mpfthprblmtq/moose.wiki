@@ -23,4 +23,4 @@ I solved a lot of these problems I've seen with other applications by creating m
 
 Check out the [Downloading and Running Moose](https://github.com/mpfthprblmtq/moose/wiki/Downloading-and-Running-Moose) article to get Moose running on your machine.
 
-Need some help getting started?  Check out the [Getting Started](https://github.com/mpfthprblmtq/moose/wiki/Getting-Started) page in this wiki!
+Need some help getting started?  Check out the [Getting Started](https://github.com/mpfthprblmtq/moose/wiki/Using-Moose) page in this wiki!
