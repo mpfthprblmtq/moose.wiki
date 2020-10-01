@@ -46,7 +46,3 @@ This is a logging window that shows you the actions you have performed on the tr
 
 10.  __Multiple Track Editor:__  
 A basic editor used to edit multiple track's information.  Check out The Basics to learn more about this.
-
-MOVE THIS TO A SEPARATE ARTICLE
-If you have multiple tracks selected in the table, these fields will populate with the editable fields.  These fields will automatically be populated based on the values in the table.  For instance, let's say you have one whole album selected, so all the of tracks in that album are selected.  The Album field in this editor will show as that album title, since all the tracks have that field in common.  On the flipside, if any of the tracks that are selected have different values, such as the Track Titles, which are usually different, the value in this editor will show as "-" meaning there are multiple values in that field.  
-These fields are editable, so you can edit the values in this editor.  Either press the "Update Fields" button or press Enter when you are in a field to propagate these changes to the table.
