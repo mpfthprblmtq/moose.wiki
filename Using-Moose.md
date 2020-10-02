@@ -1,5 +1,6 @@
 __Table of Contents:__
 * [The Basics](https://github.com/mpfthprblmtq/moose/wiki/Using-Moose#the-basics)
+* [Table Navigation](https://github.com/mpfthprblmtq/moose/wiki/Using-Moose#table-navigation)
 * [Multiple Track Editor](https://github.com/mpfthprblmtq/moose/wiki/Using-Moose#multiple-track-editor)
 
 <br/>
