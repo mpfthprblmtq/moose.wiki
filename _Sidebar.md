@@ -4,8 +4,10 @@
    -[Downloading Moose](https://github.com/mpfthprblmtq/moose/wiki/Getting-Started#downloading-moose)  
    -[How To Use Moose](https://github.com/mpfthprblmtq/moose/wiki/Getting-Started#getting-started-with-moose)  
 
+[The User Interface](https://github.com/mpfthprblmtq/moose/wiki/The-User-Interface)  
+   -[Main Interface](https://github.com/mpfthprblmtq/moose/wiki/The-User-Interface#main-interface)  
+
 [Using Moose](https://github.com/mpfthprblmtq/moose/wiki/Using-Moose)  
-   -[The User Interface](https://github.com/mpfthprblmtq/moose/wiki/Using-Moose#the-user-interface)  
    -[The Basics](https://github.com/mpfthprblmtq/moose/wiki/Using-Moose#the-basics)  
    -[Multiple Track Editor](https://github.com/mpfthprblmtq/moose/wiki/Using-Moose#multiple-track-editor)  
    -[Autotagging](https://github.com/mpfthprblmtq/moose/wiki/Using-Moose#autotagging)  
