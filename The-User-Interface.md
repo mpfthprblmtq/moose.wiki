@@ -67,7 +67,8 @@ Accessed by going to Help -> Settings or by using the __⌘, (comma)__ shortcut.
    2.  __Add/Submit Button:__  
        A button to add a new genre.  When you click in the list to  
        select an item, the text on the button will change from "Add"  
-       to "Submit" so you can submit the change to that specific genre.
+       to "Submit" so you can submit the change to that specific  
+       genre.
 
    3.  __Delete Button:__  
        Button that allows you to delete a genre.  Click on a genre in  
@@ -81,10 +82,11 @@ Accessed by going to Help -> Settings or by using the __⌘, (comma)__ shortcut.
        *Note:  New genres that you've added and not saved yet will  
        show up as bold and italicized, as shown here.*
 
+<br/>
+
    6.  __Restore Defaults Button:__  
        A button that allows you to restore __ALL__ of your settings to the default values.  
        *Note:  This will default everything, including your API key and CSE ids in the album art finder.*
 
-   7.  __Save Settings Button:__
-       A button that allows you to save the settings you have edited.  Any settings you've changed will  
-       show as green.
+   7.  __Save Settings Button:__  
+       A button that allows you to save the settings you have edited.  Any settings you've changed will show as green.
