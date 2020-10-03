@@ -90,3 +90,11 @@ Accessed by going to Help -> Settings or by using the __⌘, (comma)__ shortcut.
 
    7.  __Save Settings Button:__  
        A button that allows you to save the settings you have edited.  Any settings you've changed will show as green.
+
+<br/>
+
+<br/>
+
+### Logging
+
+<img align="left" src="https://prblmtq.com/projects/moose/images/settings-logging.png" width="400">
