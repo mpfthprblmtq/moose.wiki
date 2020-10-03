@@ -10,7 +10,9 @@ __Table of Contents:__
 ## The Basics
 
 To get started using Moose, import tracks by either dragging mp3 files to the table, or by going to File -> Open (__⌘O__).  This will open those files and display all the information it can find in the table.  
-*Note:  Moose will only pull in .mp3 files, the status logs how many files of each type loaded and didn't load*
+*Note:  Moose will only pull in .mp3 files*
+
+<br/>
 
 ### Table Navigation
 
@@ -26,14 +28,31 @@ You can edit this field by clicking in the row + column you want to change.  Nor
 
 ### More Detailed Track Information
 
+<img align="left" src="https://prblmtq.com/projects/moose/images/info.png" width="200">
+
+<br/>
+
+<br/>
+
+<br/>
+
 You can right click on any row, and choose "More Info..." in the pop up menu that appears to open a dialog with some more detailed information on the track.  Besides the usual Title, Artist, Album, etc, you can see:
-* Track length
-* Bitrate
-* Sample rate
-* Comment
+
+    - Track length  
+    - Bitrate  
+    - Sample rate  
+    - Comment  
 
 You can also edit the same information you could usually edit on this modal, with the added editable comment field.  The other fields are not editable.  
 To edit track information in this modal, click the Edit button in the bottom right corner, which makes the text fields editable.  The button will now say "Submit," which you can press when you're done editing the fields.  You'll see the values change on the table as you save values.  You can also click the left and right arrow buttons to go to the next/previous rows.  Those buttons also save the values in the table.
+
+<br/>
+
+<br/>
+
+<br/>
+
+<br/>
 
 <br/>
 
