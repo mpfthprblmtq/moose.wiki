@@ -129,15 +129,17 @@ Accessed by going to Help -> Settings or by using the __⌘, (comma)__ shortcut.
 
 <img alt="settings-files" align="left" src="https://prblmtq.com/projects/moose/images/settings-files.png" width="400">
 
+<br/>
+
+<br/>
+
    1.  __Browse Button:__  
-       Click this button to open a file choose to set your library location.
+       Click this button to open a file choose to set your library  
+       location.
 
    2.  __Library Location:__  
-       The current location of your music library.  Will not show if it's not set.
-
-<br/>
-
-<br/>
+       The current location of your music library.  Will not show  
+       if it's not set.
 
 <br/>
 
@@ -167,6 +169,10 @@ Accessed by going to Help -> Settings or by using the __⌘, (comma)__ shortcut.
 
 <img alt="settings-api" align="left" src="https://prblmtq.com/projects/moose/images/settings-api.png" width="400">
 
+<br/>
+
+<br/>
+
    1.  __Custom Search Engine ID:__  
        The id of your CSE.
 
@@ -181,6 +187,8 @@ Accessed by going to Help -> Settings or by using the __⌘, (comma)__ shortcut.
 
    5.  __Preferred Cover Art Size:__  
        The size you'd like your cover art to be.
+
+<br/>
 
 <br/>
 
