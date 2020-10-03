@@ -51,52 +51,6 @@ A basic editor used to edit multiple track's information.  Check out the [Multip
 
 <br/>
 
-## More Info
-
-<img align="left" src="https://prblmtq.com/projects/moose/images/info.png" width="200">
-
-<br/>
-
-<br/>
-
-<br/>
-
-<br/>
-
-Right clicking a track on a row will show a pop up menu where you can select "More Info..."  This opens a modal window where you can see more details on a track.
-
-Check out the [More Information](https://github.com/mpfthprblmtq/moose/wiki/Using-Moose#more-detailed-track-information) article for more info.
-
-<br/>
-
-<br/>
-
-<br/>
-
-<br/>
-
-<br/>
-
-<br/>
-
-<br/>
-
-<br/>
-
-<br/>
-
-<br/>
-
-<br/>
-
-<br/>
-
-<br/>
-
-<br/>
-
-<br/>
-
 ## Settings Menu
 
 <img align="left" src="https://prblmtq.com/projects/moose/images/settings-genres.png" width="400">
