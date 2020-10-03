@@ -197,15 +197,3 @@ Accessed by going to Help -> Settings or by using the __⌘, (comma)__ shortcut.
 <br/>
 
 <br/>
-
----
-
-<br/>
-
-## Audit/Cleanup
-
-Accessed by going to Actions -> Audit...
-
-### Audit UI
-
-<img alt="audit-audit" align="left" src="https://prblmtq.com/projects/moose/images/audit-audit.png" width="400">
