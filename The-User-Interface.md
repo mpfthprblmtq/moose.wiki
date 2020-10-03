@@ -59,7 +59,7 @@ Accessed by going to Help -> Settings or by using the __⌘, (comma)__ shortcut.
 
 ### Genre List
 
-<img align="left" src="https://prblmtq.com/projects/moose/images/settings-genres.png" width="400">
+<img alt="settings-genres" align="left" src="https://prblmtq.com/projects/moose/images/settings-genres.png" width="400">
 
    1.  __Genre Textfield:__  
        The input for adding a new genre to the list.  
@@ -97,4 +97,93 @@ Accessed by going to Help -> Settings or by using the __⌘, (comma)__ shortcut.
 
 ### Logging
 
-<img align="left" src="https://prblmtq.com/projects/moose/images/settings-logging.png" width="400">
+<img alt="settings-logging" align="left" src="https://prblmtq.com/projects/moose/images/settings-logging.png" width="400">
+
+   1.  __Enhanced Debugging Checkbox:__  
+       An option to enable enhanced debugging.  
+       *Note:  Not implemented fully yet.*
+
+   2.  __Developer Mode:__  
+       An option to enable dev mode.  
+       *Note:  Not implemented fully yet.*
+
+   3.  __Open Event Log Button:__  
+       Opens the event log.
+
+   4.  __Clear Event Log Button:__  
+       Clears the event log after asking for confirmation.
+
+   5.  __Open Error Log Button:__  
+       Opens the error log.
+
+   6.  __Clear Error Log Button:__  
+       Clears the error log after asking for confirmation.
+
+<br/>
+
+<br/>
+
+<br/>
+
+### Files
+
+<img alt="settings-files" align="left" src="https://prblmtq.com/projects/moose/images/settings-files.png" width="400">
+
+   1.  __Browse Button:__  
+       Click this button to open a file choose to set your library location.
+
+   2.  __Library Location:__  
+       The current location of your music library.  Will not show if it's not set.
+
+<br/>
+
+<br/>
+
+<br/>
+
+<br/>
+
+<br/>
+
+<br/>
+
+<br/>
+
+<br/>
+
+<br/>
+
+<br/>
+
+<br/>
+
+<br/>
+
+<br/>
+
+<br/>
+
+### API Config
+
+<img alt="settings-api" align="left" src="https://prblmtq.com/projects/moose/images/settings-api.png" width="400">
+
+   1.  __Custom Search Engine ID:__  
+       The id of your CSE.
+
+   2.  __API Key:__  
+       Your unique API key for your CSE.
+
+   3.  __Date last used:__  
+       The date that your CSE was last used.
+
+   4.  __Times used today:__  
+       Times that your CSE was used today out of the maximum 100.
+
+   5.  __Preferred Cover Art Size:__  
+       The size you'd like your cover art to be.
+
+<br/>
+
+<br/>
+
+asdf
