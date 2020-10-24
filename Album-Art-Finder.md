@@ -15,7 +15,11 @@ If, for some reason, the cover artwork wasn't found in your search results, ther
 
 <img alt="album-art-finder" src="https://prblmtq.com/projects/moose/images/album-art-finder.png" width="400">
 
-1.  What are you searching for?
+<br/>
+
+<br/>
+
+1.  The art we're searching for
 2.  Search Query field, this is editable and is what the service will search for
 3.  Search button, click this to kick off the service
 4.  Image source and size, the url source of the image and the original size of the image
