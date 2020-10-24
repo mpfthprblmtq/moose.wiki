@@ -9,9 +9,23 @@ If, for some reason, the cover artwork wasn't found in your search results, ther
 
 *Hopefully, in a future release, there will be a spot on the finder frame where you can drag the image from google, and it'll create the file that way.  Stay tuned for that.*
 
+---
+
 ### The Interface
 
+<img alt="album-art-finder" src="https://prblmtq.com/projects/moose/images/album-art-finder.png" width="400">
 
+1.  What are you searching for?
+2.  Search Query field, this is editable and is what the service will search for
+3.  Search button, click this to kick off the service
+4.  Image source and size, the url source of the image and the original size of the image
+5.  Progress bar, tells you how far along the process you are
+6.  Image preview, self explanatory
+7.  Open Google Images button, opens a new google images tab in your default web browser with the search already populated
+8.  Confirm button, clicking this will set the cover artwork of the album you're working on, creates the file, and closes the window
+9.  Left/Right buttons, allows you to go through the images to choose the one you want
+
+---
 
 ### Configuring the album art finder
 
