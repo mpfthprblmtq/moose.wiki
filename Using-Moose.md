@@ -34,8 +34,6 @@ You can edit this field by clicking in the row + column you want to change.  Nor
 
 <br/>
 
-<br/>
-
 You can right click on any row or selection of rows, and choose "More Info..." in the pop up menu that appears to open a dialog with some more detailed information on the track.  Besides the usual Title, Artist, Album, etc, you can see:
 
     - Track length  
