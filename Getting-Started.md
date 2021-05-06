@@ -38,6 +38,4 @@ After you've done all that, you should be good to Run the project!
 
 <br/>
 
-# Getting Started with Moose
-
 To get started using Moose, follow along with the articles over in [Using Moose](https://github.com/mpfthprblmtq/moose/wiki/Using-Moose)!
