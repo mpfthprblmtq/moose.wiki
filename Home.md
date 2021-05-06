@@ -19,6 +19,8 @@ I solved a lot of these problems I've seen with other applications by creating m
 
 <br/>
 
+![main-preview](https://prblmtq.com/projects/moose/images/main-frame-preview.png)
+
 ## How do I get started using Moose?
 
 Check out the [Downloading Moose](https://github.com/mpfthprblmtq/moose/wiki/Getting-Started#downloading-moose) article to get Moose running on your machine.
