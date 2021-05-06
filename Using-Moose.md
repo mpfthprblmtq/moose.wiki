@@ -62,7 +62,8 @@ You can right click on any row or selection of rows, and choose "More Info..." i
     - Comment  
 
 You can also edit the same information you could usually edit on this modal, with the added editable comment field.  The track length, bitrate, and sample rate are not editable.
-Similar to the multiple fields panel in the bottom right of the main table window, any fields that have the same value across all selected will show as they are.  Any field that differs across the rows will show as "-" in the field.
+
+Similar to the multiple fields panel in the bottom right of the main table window, any fields that have the same value across all selected will show as they are.  Any field that differs across the rows will show as "-" in the field.  
 To edit track information in this modal, click the Edit button in the bottom right corner, which makes the text fields editable.  The button will now say "Submit," which you can press when you're done editing the fields.  You'll see the values change on the table as you save values.  You can also click the left and right arrow buttons to go to the next/previous rows.  Those buttons also save the values in the table.  The left and right arrow buttons will be disabled if you have multiple rows selected.
 
 <br />
