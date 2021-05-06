@@ -4,7 +4,7 @@
    -[Downloading Moose](https://github.com/mpfthprblmtq/moose/wiki/Getting-Started#downloading-moose)   
 
 [The User Interface](https://github.com/mpfthprblmtq/moose/wiki/The-User-Interface)  
-   -[Main Interface](https://github.com/mpfthprblmtq/moose/wiki/The-User-Interface#main-interface)  
+   -[Main Interface](https://github.com/mpfthprblmtq/moose/wiki/The-User-Interface#main-interface)   
    -[Settings Menu](https://github.com/mpfthprblmtq/moose/wiki/The-User-Interface#settings-menu)
 
 [Using Moose](https://github.com/mpfthprblmtq/moose/wiki/Using-Moose)  
