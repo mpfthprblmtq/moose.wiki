@@ -52,8 +52,6 @@ These fields are editable, so you can edit the values there, even the uncommon "
 
 <br/>
 
-<br/>
-
 You can right click on any row or selection of rows, and choose "More Info..." in the pop up menu that appears to open a dialog with some more detailed information on the track.  Besides the usual Title, Artist, Album, etc, you can see:
 
     - Track length  
