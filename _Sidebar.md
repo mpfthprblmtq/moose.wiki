@@ -5,7 +5,7 @@
 
 [The User Interface](https://github.com/mpfthprblmtq/moose/wiki/The-User-Interface)  
    -[Main Interface](https://github.com/mpfthprblmtq/moose/wiki/The-User-Interface#main-interface)   
-   -[Settings Menu](https://github.com/mpfthprblmtq/moose/wiki/The-User-Interface#settings-menu)
+   -[Settings Menu](https://github.com/mpfthprblmtq/moose/wiki/The-User-Interface#settings-menu)
 
 [Using Moose](https://github.com/mpfthprblmtq/moose/wiki/Using-Moose)  
    -[The Basics](https://github.com/mpfthprblmtq/moose/wiki/Using-Moose#the-basics)  
