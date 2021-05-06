@@ -1,8 +1,7 @@
 [Home](https://github.com/mpfthprblmtq/moose/wiki)  
 
 [Getting Started](https://github.com/mpfthprblmtq/moose/wiki/Getting-Started)  
-   -[Downloading Moose](https://github.com/mpfthprblmtq/moose/wiki/Getting-Started#downloading-moose)  
-   -[How To Use Moose](https://github.com/mpfthprblmtq/moose/wiki/Getting-Started#getting-started-with-moose)  
+   -[Downloading Moose](https://github.com/mpfthprblmtq/moose/wiki/Getting-Started#downloading-moose)   
 
 [The User Interface](https://github.com/mpfthprblmtq/moose/wiki/The-User-Interface)  
    -[Main Interface](https://github.com/mpfthprblmtq/moose/wiki/The-User-Interface#main-interface)  
