@@ -26,6 +26,26 @@ You can edit this field by clicking in the row + column you want to change.  Nor
 
 <br/>
 
+## Multiple Track Editor
+
+![multiple-track-editor](https://prblmtq.com/projects/moose/images/main-frame-multiple-track-editor.png)
+
+If you have multiple tracks selected in the table, these fields will populate with the editable fields.  These fields will automatically be populated based on the values in the table.  
+
+Let's take the example above into consideration.  Notice how all of the tracks in the table are selected.  These all happen to be from the same album *Places We Don't Know*.  The Album field in this editor will show as that album title, *Places We Don't Know*, since all the tracks have that field in common.  On the flipside, if any of the tracks that are selected have different values, such as the Track Titles, which are usually different, the value in this editor will show as "-" meaning there are multiple values in that field.
+
+These fields are editable, so you can edit the values there, even the uncommon "-" fields.  Either press the "Update Fields" button or press Enter when you are typing in a field to propagate these changes to the table.
+
+<br/>
+
+<br/>
+
+<br/>
+
+<br/>
+
+<br/>
+
 ### More Detailed Track Information
 
 <img align="left" src="https://prblmtq.com/projects/moose/images/info.png" width="200">
@@ -45,22 +65,5 @@ You can also edit the same information you could usually edit on this modal, wit
 Similar to the multiple fields panel in the bottom right of the main table window, any fields that have the same value across all selected will show as they are.  Any field that differs across the rows will show as "-" in the field.
 To edit track information in this modal, click the Edit button in the bottom right corner, which makes the text fields editable.  The button will now say "Submit," which you can press when you're done editing the fields.  You'll see the values change on the table as you save values.  You can also click the left and right arrow buttons to go to the next/previous rows.  Those buttons also save the values in the table.  The left and right arrow buttons will be disabled if you have multiple rows selected.
 
-<br/>
+<br />
 
-<br/>
-
-<br/>
-
-<br/>
-
-<br/>
-
-## Multiple Track Editor
-
-![multiple-track-editor](https://prblmtq.com/projects/moose/images/main-frame-multiple-track-editor.png)
-
-If you have multiple tracks selected in the table, these fields will populate with the editable fields.  These fields will automatically be populated based on the values in the table.  
-
-Let's take the example above into consideration.  Notice how all of the tracks in the table are selected.  These all happen to be from the same album *Places We Don't Know*.  The Album field in this editor will show as that album title, *Places We Don't Know*, since all the tracks have that field in common.  On the flipside, if any of the tracks that are selected have different values, such as the Track Titles, which are usually different, the value in this editor will show as "-" meaning there are multiple values in that field.
-
-These fields are editable, so you can edit the values there, even the uncommon "-" fields.  Either press the "Update Fields" button or press Enter when you are typing in a field to propagate these changes to the table.
