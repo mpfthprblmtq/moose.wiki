@@ -19,7 +19,7 @@ I solved a lot of these problems I've seen with other applications by creating m
 
 <br/>
 
-![main-preview](https://github.com/mpfthprblmtq/moose/tree/audit-cleanup-cleanup/src/resources/wiki/main-frame-preview.png)
+![main-preview](https://github.com/mpfthprblmtq/moose/blob/audit-cleanup-cleanup/src/resources/wiki/main-frame-preview.png)
 
 ## How do I get started using Moose?
 
