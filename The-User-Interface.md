@@ -61,7 +61,7 @@ Accessed by going to Help -> Settings or by using the __⌘, (comma)__ shortcut.
 
 ### Genre List
 
-<img alt="settings-genres" align="left" src="https://prblmtq.com/projects/moose/images/settings-genres.png" width="400">
+<img alt="settings-genres" align="left" src="https://github.com/mpfthprblmtq/moose/blob/audit-cleanup-cleanup/src/resources/wiki/settings-genres.png" width="400">
 
    1.  __Genre Textfield:__  
        The input for adding a new genre to the list.  
@@ -99,7 +99,7 @@ Accessed by going to Help -> Settings or by using the __⌘, (comma)__ shortcut.
 
 ### Logging
 
-<img alt="settings-logging" align="left" src="https://prblmtq.com/projects/moose/images/settings-logging.png" width="400">
+<img alt="settings-logging" align="left" src="https://github.com/mpfthprblmtq/moose/blob/audit-cleanup-cleanup/src/resources/wiki/settings-logging.png" width="400">
 
    1.  __Enhanced Debugging Checkbox:__  
        An option to enable enhanced debugging.  
@@ -129,7 +129,7 @@ Accessed by going to Help -> Settings or by using the __⌘, (comma)__ shortcut.
 
 ### Files
 
-<img alt="settings-files" align="left" src="https://prblmtq.com/projects/moose/images/settings-files.png" width="400">
+<img alt="settings-files" align="left" src="https://github.com/mpfthprblmtq/moose/blob/audit-cleanup-cleanup/src/resources/wiki/settings-files.png" width="400">
 
 <br/>
 
@@ -169,7 +169,7 @@ Accessed by going to Help -> Settings or by using the __⌘, (comma)__ shortcut.
 
 ### API Config
 
-<img alt="settings-api" align="left" src="https://prblmtq.com/projects/moose/images/settings-api.png" width="400">
+<img alt="settings-api" align="left" src="https://github.com/mpfthprblmtq/moose/blob/audit-cleanup-cleanup/src/resources/wiki/settings-api.png" width="400">
 
 <br/>
 
