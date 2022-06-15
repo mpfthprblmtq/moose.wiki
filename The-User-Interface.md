@@ -13,7 +13,7 @@ __Table of Contents:__
 
 ## Main Interface
 
-[![main-frame](https://prblmtq.com/projects/moose/images/main-frame.png)](https://prblmtq.com/projects/moose/images/main-frame.png)
+[![main-frame](https://github.com/mpfthprblmtq/moose/blob/audit-cleanup-cleanup/src/resources/wiki/main-frame.png)](https://github.com/mpfthprblmtq/moose/blob/audit-cleanup-cleanup/src/resources/wiki/main-frame.png)
 
 1.  __File Menu:__  
 This menu is a standard File menu, it gives you the options to quit (__⌘Q__), save (__⌘S__ or __⇧⌘S__), and open (__⌘O__).  Check out The Basics to see how to save and open files.
