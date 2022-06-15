@@ -5,11 +5,11 @@
 
 [The User Interface](https://github.com/mpfthprblmtq/moose/wiki/The-User-Interface)  
    -[Main Interface](https://github.com/mpfthprblmtq/moose/wiki/The-User-Interface#main-interface)   
-   -[Settings Menu](https://github.com/mpfthprblmtq/moose/wiki/The-User-Interface#settings-menu)
-      - [Genre List](https://github.com/mpfthprblmtq/moose/wiki/The-User-Interface#genre-list)
-      - [Logging](https://github.com/mpfthprblmtq/moose/wiki/The-User-Interface#logging)
-      - [Files](https://github.com/mpfthprblmtq/moose/wiki/The-User-Interface#files)
-      - [API Config](https://github.com/mpfthprblmtq/moose/wiki/The-User-Interface#api-config)
+   -[Settings Menu](https://github.com/mpfthprblmtq/moose/wiki/The-User-Interface#settings-menu)  
+      - [Genre List](https://github.com/mpfthprblmtq/moose/wiki/The-User-Interface#genre-list)  
+      - [Logging](https://github.com/mpfthprblmtq/moose/wiki/The-User-Interface#logging)  
+      - [Files](https://github.com/mpfthprblmtq/moose/wiki/The-User-Interface#files)  
+      - [API Config](https://github.com/mpfthprblmtq/moose/wiki/The-User-Interface#api-config)  
 
 [Using Moose](https://github.com/mpfthprblmtq/moose/wiki/Using-Moose)  
    -[The Basics](https://github.com/mpfthprblmtq/moose/wiki/Using-Moose#the-basics)  
